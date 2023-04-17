@@ -21,4 +21,4 @@ We propose a RFID based automated re-fuelling solution, which identifies the veh
 
 ## UML Sequence Diagram
 
-<img src="https://github.com/nihanth777/embedded/blob/Masoom/Sequence Diagram.png" width="100" height="100">
+<img src="https://github.com/nihanth777/embedded/blob/Masoom/Sequence Diagram.png" width="700" height="700">
