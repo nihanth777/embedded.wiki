@@ -18,3 +18,7 @@ We propose a RFID based automated re-fuelling solution, which identifies the veh
 ## Social Media Handles
 1. [Instagram](https://instagram.com/s_a_d__1.0?igshid=NjNlMDhmYTc= "Instagram")
 2. [Facebook](https://www.facebook.com/profile.php?id=100091448425835&mibextid=ZbWKwL "Facebook")
+
+## UML Sequence Diagram
+
+<img src="https://github.com/nihanth777/embedded/blob/Masoom/Sequence Diagram.png" width="100" height="100">
